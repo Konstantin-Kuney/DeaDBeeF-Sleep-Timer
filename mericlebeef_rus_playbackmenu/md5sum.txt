@@ -1,0 +1,4 @@
+62e25b997c400fd804f7ddee5c171c7b  ddb_mericlebeef.so
+ec13b3c17c9ab1bdbbb0d4d55e56f09f  Makefile
+23a82857ac4a02d9c8103692832fe735  mericlebeef.c
+997c679e3285f7058223ff000c2bd599  README.md
