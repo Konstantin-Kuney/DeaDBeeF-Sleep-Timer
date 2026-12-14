@@ -1,53 +1,138 @@
-# Mericlebeef - DeadBeeF sleep timer.
 
-## How to Install
+[Russian](#Russian) / [English](./README_EN.md)
 
-### Step 1
+## Russian
+----------
 
-#### Debian/Ubuntu
-```sh
-sudo apt install deadbeef deadbeef-dev pkg-config
+**Mericlebeef** - Таймер сна для музыкального проигрывателя DeaDBeeF.
+
+## Оглавление
+-------------
+
+* [Содержимое](#Содержимое)
+* [Установка/Удаление плагина с помощью пакетного менеджера](#УстановкаУдаление-плагина-с-помощью-пакетного-менеджера)
+* [Установка/Удаление плагина вручную](#УстановкаУдаление-плагина-вручную)
+* [Компиляция плагина из исходного кода](#Компиляция-плагина-из-исходного-кода)
+* [Скриншоты](#Скриншоты)
+* [Дополнительная информация](#Дополнительная-информация)
+
+## Содержимое:
+--------------
+
+* `mericlebeef_eng_original` - исходный код оригинальной версии
+* `mericlebeef_eng_playbackmenu` - исходный код форка (английский)
+* `mericlebeef_rus_playbackmenu` - исходный код форка (русский)
+---
+* `ChangeLog` - история изменений
+---
+* `mericlebeef_eng_original.webp` - скриншот
+* `mericlebeef_eng_playbackmenu.webp` - скриншот
+* `mericlebeef_rus_playbackmenu.webp` - скриншот
+---
+* `README.md` - данный файл описания
+* `README_EN.md` - английский файл описания
+
+## Linux
+--------
+
+## Установка/Удаление плагина с помощью пакетного менеджера:
+------------------------------------------------------------
+
+**Внимание! Установочные бинарные пакеты плагинов собраны для стабильного DeaDBeeF-static установленного из deb-пакета с [официального сайта](https://deadbeef.sourceforge.io/download.html). Если вы собрали DeaDBeeF-devel из [исходников](https://github.com/DeaDBeeF-Player/deadbeef), то путь к папке с плагинами будет другим. В таком случае, скопируйте .so файлы плагинов в соответстветствующую папку.**
+
+### 1.Загрузите пакет из релизов GitHub репозитория:
+```
+https://github.com/Konstantin-Kuney/DeaDBeeF-Sleep-Timer/releases
 ```
 
-### Arch
-```sh
-sudo pacman -S deadbeef pkgconf
+### 2.Установите пакет с помощью пакетного менеджера:
+
+Debian/Ubuntu:
 ```
-Just make sure to install the deadbeef header and pkg-config.
-
-### Step 2
-
-Clone the repo and cd to it.
-
-```sh
-git clone https://github.com/mochidaz/mericlebeef
-cd mericlebeef
+sudo dpkg -i mericlebeef-rus-playbackmenu-1.0_1.0.20261213-1_amd64.deb
 ```
 
-### Step 3
-
-Build
-
-```sh
-make
+RedHat/Fedora:
+```
+sudo dnf install mericlebeef-rus-playbackmenu-1.0-1.0.20261213-2.x86_64.rpm
 ```
 
-Or if you can't install the headers via package manager:
+### 3.Удаление плагина с помощью пакетного менеджера:
 
-```sh
-make DEADBEEF_INC=/path/to/deadbeef/include/dir
+Debian/Ubuntu:
+```
+$ sudo apt-get purge mericlebeef-rus-playbackmenu-1.0
 ```
 
-### Step 4
+RedHat/Fedora:
+```
+$ sudo dnf remove mericlebeef-rus-playbackmenu-1.0
+```
 
-After compiling, a .so file will be generated. Using this repo's Makefile will
-install it to `/opt/deadbeef/lib/deadbeef`, which is the only path I've tested.
-You can look for where deadbeef stores plugins on your OS by yourself, and just simply copy
-the .so file to it.
+## Установка/Удаление плагина вручную:
+---------------------------------------
 
+### 1.Клонируйте GitHub репозиторий плагина:
+```
+$ cd /tmp/
+$ git clone https://github.com/Konstantin-Kuney/DeaDBeeF-Sleep-Timer.git
+```
 
-## Usage
+### 2.Перейдите в папку с исходным кодом:
+```
+$ cd DeaDBeeF-Sleep-Timer/mericlebeef_rus_playbackmenu/
+```
 
-After installing, you will be able to see a menu called "Mericlebeef" right on the menubar.
-You can then activate your sleep timer by selecting one of the options. You can also
-customize your own duration in minutes via `Preferences>Plugins>Mericlebeef`.
+### 3.Скопируйте скомпилированный .so файл в папку плагинов:
+```
+$ sudo cp ddb_mericlebeef.so /opt/deadbeef/lib/deadbeef/
+```
+
+### 4.Удаление плагина вручную:
+```
+$ sudo rm /opt/deadbeef/lib/deadbeef/ddb_mericlebeef.so
+```
+
+## Компиляция плагина из исходного кода:
+----------------------------------------
+
+### 1.Клонируйте GitHub репозиторий плагина, и перейдите в папку с исходным кодом. (см.выше).
+
+### 2.Компиляция .so файла:
+```
+$ make DEADBEEF_INC=/opt/deadbeef/include/
+```
+
+## Скриншоты:
+-------------
+
+<div align="center">
+**Оригинальная версия:**
+<img width=100% alt="mericlebeef_eng_original" src="./mericlebeef_eng_original.webp">
+
+**Данный форк (Английская версия):**
+<img width=100% alt="mericlebeef_eng_playbackmenu" src="./mericlebeef_eng_playbackmenu.webp">
+
+**Данный форк (Русская версия):**
+<img width=100% alt="mericlebeef_rus_playbackmenu" src="./mericlebeef_rus_playbackmenu.webp">
+</div>
+
+## Дополнительная информация:
+-----------------------------
+
+[Официальный сайт проигрывателя DeadBeef](https://deadbeef.sourceforge.io/)
+
+[GitHub репозиторий проекта](https://github.com/DeaDBeeF-Player/deadbeef)
+
+[Старые версии DeadBeef](https://sourceforge.net/projects/deadbeef/files/)
+
+[Плагины для проигрывателя DeadBeef](https://deadbeef.sourceforge.io/plugins.html)
+
+[Оригинальная версия плагина Mericlebeef](https://github.com/mochidaz/mericlebeef)
+
+[Данный GitHub репозиторий](https://github.com/Konstantin-Kuney/DeaDBeeF-Sleep-Timer)
+
+---
+
+[Go up / Вверх](#Russian)
+
