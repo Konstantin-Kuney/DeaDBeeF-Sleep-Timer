@@ -10,8 +10,8 @@
 --------------------
 
 * [Content](#Content)
-* [Installing/Uninstalling a plugin using a package manager](##InstallingUninstalling-a-plugin-using-a-package-manager)
-* [Installing/Uninstalling a plugin manually](##InstallingUninstalling-a-plugin-manually)
+* [Installing/Uninstalling a plugin using a package manager](#InstallingUninstalling-a-plugin-using-a-package-manager)
+* [Installing/Uninstalling a plugin manually](#InstallingUninstalling-a-plugin-manually)
 * [Compiling the plugin from source code](#Compiling-the-plugin-from-source-code)
 * [Screenshots](#Screenshots)
 * [Additional information](#Additional-information)
