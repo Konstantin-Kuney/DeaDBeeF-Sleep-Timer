@@ -6,6 +6,10 @@
 
 **Mericlebeef** - A sleep timer for the DeaDBeeF music player.
 
+* v1.0 - Stops playback after set time
+* v1.1 - Pauses playback after set time
+  Perfect for listening to audiobooks!
+
 ## Table of contents
 --------------------
 
@@ -19,9 +23,12 @@
 ## Content:
 -----------
 
-* `mericlebeef_eng_original` - source code of the original version
-* `mericlebeef_eng_playbackmenu` - fork source code (english)
-* `mericlebeef_rus_playbackmenu` - fork source code (russian)
+* `mericlebeef_eng_original_1.0` - source code of the original version 1.0
+* `mericlebeef_eng_playbackmenu_1.0` - fork source code (english) v1.0
+* `mericlebeef_rus_playbackmenu_1.0` - fork source code (russian) v1.0
+---
+* `mericlebeef_eng_playbackmenu_1.1` - fork source code (english) v1.1
+* `mericlebeef_rus_playbackmenu_1.1` - fork source code (russian) v1.1
 ---
 * `ChangeLog` - change history
 ---
@@ -49,24 +56,24 @@ https://github.com/Konstantin-Kuney/DeaDBeeF-Sleep-Timer/releases
 
 Debian/Ubuntu:
 ```
-sudo dpkg -i mericlebeef-eng-playbackmenu-1.0_1.0.20261213-1_amd64.deb
+sudo dpkg -i mericlebeef-eng-playbackmenu-1.1_1.1.20261217-1_amd64.deb
 ```
 
 RedHat/Fedora:
 ```
-sudo dnf install mericlebeef-eng-playbackmenu-1.0-1.0.20261213-2.x86_64.rpm
+sudo dnf install mericlebeef-eng-playbackmenu-1.1-1.1.20261217-2.x86_64.rpm
 ```
 
 ### 3.Uninstalling a plugin using package manager:
 
 Debian/Ubuntu:
 ```
-$ sudo apt-get purge mericlebeef-eng-playbackmenu-1.0
+$ sudo apt-get purge mericlebeef-eng-playbackmenu-1.1
 ```
 
 RedHat/Fedora:
 ```
-$ sudo dnf remove mericlebeef-eng-playbackmenu-1.0
+$ sudo dnf remove mericlebeef-eng-playbackmenu-1.1
 ```
 
 ## Installing/Uninstalling a plugin manually:
@@ -80,7 +87,7 @@ $ git clone https://github.com/Konstantin-Kuney/DeaDBeeF-Sleep-Timer.git
 
 ### 2.Navigate to the folder with the source code:
 ```
-$ cd DeaDBeeF-Sleep-Timer/mericlebeef_eng_playbackmenu/
+$ cd DeaDBeeF-Sleep-Timer/mericlebeef_eng_playbackmenu_1.1/
 ```
 
 ### 3.Copy the compiled .so file to the plugins folder:
@@ -107,6 +114,7 @@ $ make DEADBEEF_INC=/opt/deadbeef/include/
 -------------
 
 <div align="center">
+
 **Original version:**
 <img width=100% alt="mericlebeef_eng_original" src="./mericlebeef_eng_original.webp">
 
